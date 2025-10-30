@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Simple Tailwind Starter</title>
+  </head>
+  <body>
+    <!-- GLOBAL CONTAINER -->
+     <div class="md:flex md:bg-paleBlue md:min-h-screen items-center justify-center">
+      <div class="flex flex-col items-center justify-center bg-white w-full md:flex-row md:max-w-[736px] rounded-3xl md:h-[512px]">
+
+        <!-- CONTAINER LEFT OR FIRST -->
+       <div class="flex flex-col items-center w-full  bg-gradient-to-b from-lightSlateBlue to-lightRoyalBlue rounded-b-3xl md:h-[512px] md:min-w-fit md:rounded-t-3xl">
+
+        <!-- YOUR RESULT HEADER -->
+         <div class="flex justify-center py-6">
+          <h3 class="text-lg font-bold font-HankenGrotesk text-lightLavender md:text-2xl md:py-9">Your Result</h3>
+         </div>
+
+         <!-- CIRCLE -->
+          <div class="flex justify-center py-6 rounded-full w-36 h-36 bg-gradient-to-b from-violetBlue to-lightRoyalBlue shadow-lightRoyalBlue shadow-xl md:w-52 md:h-52 md:-mt-8">
+
+            <!-- GRAND SCORE -->
+            <div class="flex flex-col gap-2 justify-center">
+               <h1 class="text-white font-extrabold text-center text-6xl">76</h1>
+              <p class=" text-[1rem] text-center font-bold font-HankenGrotesk text-lightSlateBlue">of 100</p>
+            </div>
+          </div>
+          
+          <!-- HEADER 2 -->
+          <h2 class="pt-6 text-white text-xl font-bold font-HankenGrotesk md:text-3xl md:pb-2">Great</h2>
+          <p class="md:hidden pb-10 text-sm text-lightLavender font-medium font-HankenGrotesk text-center">Your performance exceed 65% of <br>the people conducting the test here!</p>
+          <p class="hidden md:flex pb-10 text-sm text-lightLavender font-medium font-HankenGrotesk text-center">Your performance exceed 65% <br>of the people conducting the <br>test here!</p>
+       </div>
+
+       <!-- SUBJECT CONTAINER OR RIGHT -->
+       <div class="flex flex-col w-full bg-white">
+        <!-- SUMMARY HEADER -->
+         <div class="pt-6 pl-8 md:pt-6 mb-4">
+         <h4 class="text-lg text-darkGrayBlue font-bold font-HankenGrotesk md:text-2xl">Summary</h4>
+        </div>
+         <!--  SUBJECT MARKS -->
+          <div class="flex flex-col">
+            <!-- REACTION BACKGROUND -->
+          <div class="p-4 mx-10 mt-4 flex justify-between bg-red-50 rounded-lg">
+            <!-- ICON & HEAEDER -->
+             <div class="flex space-x-3">
+             <img src="images/flash-outline.svg" alt="" class="icon-flash w-6 opacity-50">
+             <!--REACTION HEADER -->
+              <h5 class="text-[1rem] font-HankenGrotesk font-meidum text-lightRed">Reaction</h5>
+            </div>
+            <!-- SCORE -->
+             <div class="flex">
+              <p class="text-sm font-bold font-HankenGrotesk text-darkGrayBlue">80 <span class="opacity-50">/ 100</span></p>
+             </div>
+          </div>
+          <!-- MEMORY BACKGROUND -->
+          <div class="p-4 mx-10 mt-4 flex justify-between bg-orange-50 rounded-lg">
+            <!-- ICON & HEADER -->
+             <div class="flex space-x-3">
+             <img src="images/brain-svgrepo-com.svg" alt="" class="icon-memory w-6">
+             <!-- MEMORY HEADER -->
+              <h5 class="text-[1rem] font-HankenGrotesk font-meidum text-orangeYellow">Memory</h5>
+            </div>
+            <!-- SCORE -->
+             <div class="flex">
+              <p class="text-sm font-bold font-HankenGrotesk text-darkGrayBlue">92 <span class="opacity-50">/ 100</span></p>
+             </div>
+          </div>
+          <!-- VERBAL BACKGROUND -->
+          <div class="p-4 mx-10 mt-4 flex justify-between bg-green-50 rounded-lg">
+            <!-- ICON &HEADER -->
+             <div class="flex space-x-3">
+             <img src="images/chatbubble-ellipses-outline.svg" alt="" class="icon-chat w-6 opacity-75">
+             <!--VERBAL HEADER -->
+              <h5 class="text-[1rem] font-HankenGrotesk font-meidum text-greenTeal">Verbal</h5>
+            </div>
+            <!-- SCORE -->
+             <div class="flex">
+              <p class="text-sm font-bold font-HankenGrotesk text-darkGrayBlue">61 <span class="opacity-50">/ 100</span></p>
+             </div>
+          </div>
+          <!-- VISUAL BACKGROUND -->
+          <div class="p-4 mx-10 mt-4 flex justify-between bg-blue-50 rounded-lg">
+            <!-- ICON & HEADER -->
+             <div class="flex space-x-3">
+             <img src="images/eye-outline.svg" alt="" class="icon-eye w-6">
+             <!-- VISUAL HEADER -->
+              <h5 class="text-[1rem] font-HankenGrotesk font-meidum text-cobaltBlue">Visual</h5>
+            </div>
+            <!-- SCORE -->
+             <div class="flex">
+              <p class="text-sm font-bold font-HankenGrotesk text-darkGrayBlue">73 <span class="opacity-50">/ 100</span></p>
+             </div>
+          </div>
+
+          <!-- BUTTON -->
+            <div class="mt-6 mx-10">
+              <button class="rounded-full hover:bg-gradient-to-b bg-darkGrayBlue hover:from-lightSlateBlue hover:to-lightRoyalBlue w-full text-lg font-bold text-white text-center p-4 font-HankenGrotesk">Continue</button>
+            </div>
+          </div>  
+      </div>
+     </div>
+  </body>
+  </html>
+     
